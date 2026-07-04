@@ -1,0 +1,14 @@
+{
+    "name": "live-notification-with-pub-sub",
+    "version": "1.0.0",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "api": "node src/api.js",
+        "subscriber": "node src/subscriber.js"
+    },
+    "dependencies": {
+        "express": "^5.2.1",
+        "ioredis": "^5.11.1"
+    }
+}
